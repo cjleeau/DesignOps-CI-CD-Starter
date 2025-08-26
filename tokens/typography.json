@@ -1,0 +1,32 @@
+{
+  "font": {
+    "familyBase": {
+      "value": "Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, sans-serif"
+    },
+    "size": {
+      "sm": {
+        "value": "12px"
+      },
+      "md": {
+        "value": "14px"
+      },
+      "lg": {
+        "value": "16px"
+      },
+      "xl": {
+        "value": "20px"
+      }
+    },
+    "weight": {
+      "regular": {
+        "value": "400"
+      },
+      "medium": {
+        "value": "500"
+      },
+      "bold": {
+        "value": "700"
+      }
+    }
+  }
+}

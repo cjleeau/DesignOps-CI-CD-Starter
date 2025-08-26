@@ -1,0 +1,25 @@
+{
+  "color": {
+    "primary": {
+      "value": "#004165"
+    },
+    "secondary": {
+      "value": "#007dba"
+    },
+    "background": {
+      "value": "#ffffff"
+    },
+    "text": {
+      "value": "#111111"
+    },
+    "success": {
+      "value": "#0a8a0a"
+    },
+    "warning": {
+      "value": "#c77d00"
+    },
+    "danger": {
+      "value": "#b00020"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "mrleeco-design-system-starter",
+  "version": "0.1.0",
+  "description": "Starter repo for DesignOps CI/CD with tokens, components, and GitHub Actions",
+  "main": "src/index.js",
+  "scripts": {
+    "build:tokens": "node scripts/build-tokens.js",
+    "build": "npm run build:tokens",
+    "test": "echo \"No tests yet\" && exit 0",
+    "prepare": "npm run build:tokens",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "style-dictionary",
+    "ci-cd",
+    "designops"
+  ],
+  "author": "Chris (Mr Lee Co)",
+  "license": "MIT",
+  "devDependencies": {
+    "style-dictionary": "^3.9.2"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  }
+}
