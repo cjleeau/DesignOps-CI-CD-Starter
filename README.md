@@ -1,4 +1,4 @@
-# Mr Lee Co — Design System CI/CD Starter
+# Design System CI/CD Starter
 
 A minimal, production-ready starter for **DesignOps automation**:
 - Design tokens managed with **Style Dictionary**
